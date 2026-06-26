@@ -1,6 +1,5 @@
 # Cardputer Zero ~~repository~~ collection
 A collection of multiple repositories & links related to Cardputer Zero by M5Stack
-
 ---
 
 ![Cardputer](https://cdn.shopify.com/s/files/1/0056/7689/2250/files/One-Click_to_Build_Share_and_Run_6d5a481a-6e9c-4230-9284-e1ad000863e3.png)
@@ -13,9 +12,9 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 
 ### *Shop/Sales-related* :
 - [M5Stack official shop](https://shop.m5stack.com/)
-- [Cardputer Zero Super Early Bird Kickstarter reservations](https://m5stack.com/cardputerzero)
-- [Check your Cardputer Zero Super Early Bird reservation](https://vm.pledgebox.com/query/Cardputer-Zero)
 - [Cardputer Zero Kickstarter page](https://www.kickstarter.com/projects/m5stack/cardputerzero)
+- [M5Stack official website page (infos + Kickstarter link)](https://m5stack.com/cardputerzero)
+- [Check your Cardputer Zero Super Early Bird reservation](https://vm.pledgebox.com/query/Cardputer-Zero)
 
 ### *Communication* :
 - [M5Stack's official website](https://m5stack.com/)
@@ -36,6 +35,7 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 - [dianjixz's GitHub profile](https://github.com/dianjixz)
 - [zhuzhe1983's GitHub profile](https://github.com/zhuzhe1983)
 - [Cardputer Zero repo collection - This repo as a star list](https://github.com/stars/UnAneOnyme/lists/cardputer-zero)
+- [Cardputer Zero repo collection - This repo, featured in Cardputer Zero's organization](https://github.com/CardputerZero/CardputerZeroCollection)
 
 ---
 ## Repositories
@@ -48,6 +48,8 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 - [`m5stack/CardputerZero-AppBuilder` - Build system & Application dev toolkit](https://github.com/m5stack/CardputerZero-AppBuilder)
 - [`eggfly/CardputerZero-AppBuilder-Release` - CI/CD Wrapper for AppBuilder](https://github.com/eggfly/CardputerZero-AppBuilder-Release)
 - [`CardputerZero/skill` - Codex skills for Cardputer Zero dev](https://github.com/CardputerZero/skill)
+- [`CardputerZero/cardputer-zero-fcitx5-ui` - Fcitx5 IME UI bridge](https://github.com/CardputerZero/cardputer-zero-fcitx5-ui)
+- [`CardputerZero/template` - Starter template for building Cardputer Zero apps using LVGL](https://github.com/CardputerZero/template)
 
 ### *System & OS* :
 - [`m5stack/m5stack-linux-dtoverlays` - M5Stack devices Device Tree Overlay](https://github.com/m5stack/m5stack-linux-dtoverlays)
@@ -56,6 +58,8 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 - [`dianjixz/cm0-firmware` - Pre-compiled binaries of kernel & modules for CM0](https://github.com/dianjixz/cm0-firmware)
 - [`CardputerZero/circle-boot-splash` - Bare metal boot splash screen for Cardputer Zero](https://github.com/CardputerZero/circle-boot-splash)
 - [`CardputerZero/u-boot` - Open source bootloader for embedded systems](https://github.com/CardputerZero/u-boot)
+- [`CardputerZero/cardputer-zero-os` - Cardputer Zero system profile for Debian/Raspberry Pi OS](https://github.com/CardputerZero/cardputer-zero-os)
+- [`CardputerZero/cardputer-zero-notifyd` - Cardputer Zero's notification daemon](https://github.com/CardputerZero/cardputer-zero-notifyd)
 
 ### *App Distribution/Registry* :
 - [`CardputerZero/packages` - APT Repository for Cardputer Zero applications](https://github.com/CardputerZero/packages)
@@ -73,6 +77,12 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 - [`CardputerZero/LoFiBox-Zero` - Linux-oriented Cardputer Zero's Music player](https://github.com/CardputerZero/LoFiBox-Zero)
 - [`CardputerZero/Calendar` - Calendar application for Cardputer Zero](https://github.com/CardputerZero/Calendar)
 - [`geo-tp/Retro-Zero` - Libretro-based emulator frontend for Cardputer Zero](https://github.com/geo-tp/Retro-Zero)
+- [`W5DMH/microjs8` - A JS8 transceiver controller for Cardputer Zero](https://github.com/W5DMH/microjs8)
+- [`JdaieLin/cardputer-xiaozhi` - XiaoZhi voice assistant ported to M5Cardputer](https://github.com/JdaieLin/cardputer-xiaozhi)
+- [`JdaieLin/cardputer-pwnagotchi` - Pwnagotchi client app for Cardputer Zero](https://github.com/JdaieLin/cardputer-pwnagotchi)
+- [`CardputerZero/cardputer-zero-default-apps` - Default apps bundle for Cardputer Zero Shell](https://github.com/CardputerZero/cardputer-zero-default-apps)
+- [`CardputerZero/CameraApp` - Camera app for Cardputer Zero](https://github.com/CardputerZero/CameraApp)
+- [`CardputerZero/RFID` - Standalone NFC/RFID app for Cardputer Zero](https://github.com/CardputerZero/RFID)
 
 ### *Examples* :
 - [`eggfly/CardputerZero-Examples` - App demos for Cardputer Zero](https://github.com/eggfly/CardputerZero-Examples)
@@ -80,14 +90,33 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 ### *Websites & Docs* :
 - [`CardputerZero/cardputerzero.github.io` - Cardputer Zero's online app store & Web UI](https://github.com/CardputerZero/cardputerzero.github.io)
 
-### *Launcher Replacements & OSes* :
-This special category is dedicated to repos containing software that replaces the Launcher.
+### *Launcher Replacements & Full OSes* :
+This special category is dedicated to repos containing software that replaces the Launcher as well as full OSes.
 - [`7h30th3r0n3/Raspyjack` - Offensive toolkit with Web UI, payload launcher & payload](https://github.com/7h30th3r0n3/Raspyjack)
 - [`jayis1/Zero-Day-OS-` - Lightweight pentesting OS for Cardputer Zero](https://github.com/jayis1/Zero-Day-OS-)
+- [`CardputerZero/cardputer-zero-shell` - Post-login GUI shell for Cardputer Zero](https://github.com/CardputerZero/cardputer-zero-shell)
+- [`n0xa/M5CZ-Kali-Graft` - Kali on Cardputer Zero, but with M5Stack's stock OS's App Launcher](https://github.com/n0xa/M5CZ-Kali-Graft)
+
+---
+## Others
+<details>
+<summary>OS Image links</summary>
+The following links have been found by Feng on M5Stack's Discord server. <br>
+⚠️ Warning : those are direct download links. ⚠️
+<ul><li>https://cardputer-zero-repo.oss-cn-shenzhen.aliyuncs.com/cardputerzero-trixie-arm64-latest.img.xz</li>
+<li>https://m5stack.oss-cn-shenzhen.aliyuncs.com/resource/linux/cp0/20250513_os.img.zip</li></ul>
+</details>
+<details>
+<summary>Japan-only development samples (for software & firmware devs)</summary>
+The following links have been found by Feng on M5Stack's Discord server.<br>
+<ul><li>
+<a href="https://www.switch-science.com/blogs/magazine/m5stack-cardputerzero">Switch science article</a></li>
+<li><a href="https://docs.google.com/forms/d/e/1FAIpQLSeac_4ssqbj6ht5Tuk474Esyw16_BRBtIO6pP_QY__q5JQ0HA/viewform">Apply to get a dev sample from the Switch science collaboration - Google Forms</a></li></ul>
+</details>
 
 ---
 ## About Cardputer Zero
-Cardputer Zero & Zero Lite are upcoming credit-card/palm-sized handheld computers made by [M5Stack](https://m5stack.com/) & powered by a [Raspberry Pi Compute Module Zero Lite](https://www.raspberrypi.com/products/compute-module-zero/).
+Cardputer Zero & Zero Lite are upcoming credit-card/palm-sized handheld computers made by [M5Stack](https://m5stack.com/) & powered by a [Raspberry Pi Compute Module Zero Lite](https://www.raspberrypi.com/products/compute-module-zero/). As of 2026-05-26, its [Kickstarter campaign](https://www.kickstarter.com/projects/m5stack/cardputerzero) is currently live.
 
 ### Specs\* :
 | Hardware | Spec | Available on Lite\*\* |
@@ -103,7 +132,7 @@ Cardputer Zero & Zero Lite are upcoming credit-card/palm-sized handheld computer
 | Microphone | MEMS Microphone | ✅ |
 | Camera | Sony IMX219 (8MP 3280x2464) - 4 lanes CSI interface | ❌ |
 | Wireless | 2.4GHz Wi-Fi 802.11 b/g/n, Bluetooth 5.0 & BLE | ✅ |
-| IMU | BMI270 (gyroscope + accelerometer) | ❌ |
+| Sensors | BMI270 (6-axis gyroscope + accelerometer) <br> BMM150 (3-axis magnetometer) | ❌ |
 | RTC | RX8130CE | ✅ |
 | Infrared | Infrared TX & RX (Transmit & Receive) | ✅ |
 | Codecs | Video : Decode H.264/MPEG-4 @ 1080P 30 FPS <br> Video : Encode H.264 @ 1080P 30 FPS <br> Audio : ES8389 | ✅ |
@@ -127,4 +156,7 @@ If:
 
 Feel free to edit & open a pull request, open a GitHub issue or contact me on Discord (@`1_ane_onyme`)
 
-**Last update on 2026-05-20**
+## Quick disclaimer
+If you're reading this on [`CardputerZero/CardputerZeroCollection`](https://github.com/CardputerZero/CardputerZeroCollection), it might not be up-to-date due to me not being able to merge PR there, so just know that [`UnAneOnyme/CardputerZeroCollection`](https://github.com/UnAneOnyme/CardputerZeroCollection) might be more up-to-date.
+
+**Last update on 2026-06-12**
