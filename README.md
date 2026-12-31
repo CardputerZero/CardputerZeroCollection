@@ -89,6 +89,7 @@ A collection of multiple repositories & links related to Cardputer Zero by M5Sta
 
 ### *Websites & Docs* :
 - [`CardputerZero/cardputerzero.github.io` - Cardputer Zero's online app store & Web UI](https://github.com/CardputerZero/cardputerzero.github.io)
+- [Cardputer Zero: Apps, Guides and Projects - Free setup, troubleshooting and app-development guides](https://www.tartanleaf.com/cardputer-zero/)
 
 ### *Launcher Replacements & Full OSes* :
 This special category is dedicated to repos containing software that replaces the Launcher as well as full OSes.
